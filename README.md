@@ -1,6 +1,6 @@
 # Jared Chu
 
-I work on web systems and developer tools.
+I build web systems and developer tools. Freehand is my primary coding assistant. I write down what a change needs to do, then check the result against it.
 
 ## Projects
 
